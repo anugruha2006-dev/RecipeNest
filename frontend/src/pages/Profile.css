@@ -1,0 +1,92 @@
+
+.profile-page {
+    min-height: 100vh;
+    padding: 50px 20px;
+    background: #fffaf3;
+}
+
+.profile-container {
+    max-width: 550px;
+    margin: auto;
+    padding: 35px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+}
+
+.profile-heading {
+    text-align: center;
+    color: #d65a31;
+    margin-bottom: 30px;
+}
+
+.profile-heading h1 {
+    color: #38251d;
+    margin: 12px 0;
+}
+
+.profile-heading p {
+    color: #75665e;
+}
+
+.profile-container label {
+    display: block;
+    margin: 18px 0 8px;
+    color: #38251d;
+    font-weight: 600;
+}
+
+.profile-input {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    border: 1px solid #e6d8ca;
+    border-radius: 9px;
+    color: #d65a31;
+}
+
+.profile-input input {
+    flex: 1;
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 15px;
+    background: transparent;
+}
+
+.profile-save-btn,
+.profile-logout-btn {
+    width: 100%;
+    padding: 14px;
+    margin-top: 25px;
+    border: none;
+    border-radius: 9px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 9px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.profile-save-btn {
+    background: #d65a31;
+    color: white;
+}
+
+.profile-save-btn:hover {
+    background: #b94422;
+}
+
+.profile-logout-btn {
+    background: #fce2d5;
+    color: #c34e28;
+    margin-top: 15px;
+}
+
+.profile-message {
+    text-align: center;
+    margin-top: 100px;
+    color: #d65a31;
+}

@@ -1,0 +1,59 @@
+
+#root {
+    min-height: 100vh;
+    width: 100%;
+}
+
+.app-container {
+    min-height: 100vh;
+    background: var(--cream);
+}
+
+.page-container {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 30px 5%;
+}
+
+.primary-btn {
+    background: var(--sage);
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.primary-btn:hover {
+    background: var(--dark-green);
+    transform: translateY(-2px);
+}
+
+.secondary-btn {
+    background: var(--terracotta);
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 30px;
+    font-weight: 600;
+}
+
+.secondary-btn:hover {
+    background: #bd5724;
+}
+
+.section-title {
+    color: var(--dark-green);
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 22px;
+}
+
+.card {
+    background: white;
+    border-radius: 18px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+}

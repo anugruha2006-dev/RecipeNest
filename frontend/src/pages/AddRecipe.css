@@ -1,0 +1,147 @@
+
+.add-recipe-page {
+    min-height: 100vh;
+    padding: 45px 8%;
+    background: #fffaf3;
+}
+
+.add-recipe-heading {
+    text-align: center;
+    color: #d65a31;
+    margin-bottom: 35px;
+}
+
+.add-recipe-heading h1 {
+    color: #38251d;
+    margin: 12px 0;
+}
+
+.add-recipe-heading p {
+    color: #75665e;
+}
+
+.add-recipe-form {
+    max-width: 800px;
+    margin: auto;
+    padding: 35px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+}
+
+.add-recipe-form > label,
+.add-recipe-row label {
+    display: block;
+    color: #38251d;
+    font-weight: 600;
+    margin: 18px 0 8px;
+}
+
+.add-recipe-form input,
+.add-recipe-form textarea,
+.add-recipe-form select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #e6d8ca;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    background: #fffdfb;
+}
+
+.add-recipe-form textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+.add-recipe-form input:focus,
+.add-recipe-form textarea:focus,
+.add-recipe-form select:focus {
+    border-color: #d65a31;
+}
+
+.add-recipe-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.recipe-form-section {
+    margin-top: 30px;
+}
+
+.recipe-form-section h2 {
+    color: #38251d;
+    margin-bottom: 18px;
+}
+
+.ingredient-input-row,
+.instruction-input-row {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.ingredient-input-row input {
+    flex: 1;
+}
+
+.instruction-input-row textarea {
+    flex: 1;
+}
+
+.remove-recipe-item {
+    border: none;
+    background: #fce2d5;
+    color: #c34e28;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.add-recipe-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 10px 15px;
+    margin-top: 8px;
+    background: #fce2d5;
+    color: #c34e28;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.submit-recipe-btn {
+    width: 100%;
+    padding: 15px;
+    margin-top: 30px;
+    background: #d65a31;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.submit-recipe-btn:hover {
+    background: #b94422;
+}
+
+.submit-recipe-btn:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+@media (max-width: 600px) {
+    .add-recipe-form {
+        padding: 20px;
+    }
+
+    .add-recipe-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+}

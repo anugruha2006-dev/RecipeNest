@@ -1,0 +1,43 @@
+
+.recipe-card-image {
+    position: relative;
+    width: 100%;
+}
+
+.recipe-card-image img,
+.recipe-card-image .recipe-placeholder {
+    width: 100%;
+    height: 235px;
+    object-fit: cover;
+}
+
+.recipe-heart-btn {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    width: 43px;
+    height: 43px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    border-radius: 50%;
+    background: white;
+    color: #d65a31;
+    cursor: pointer;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+    transition: transform 0.2s ease;
+}
+
+.recipe-heart-btn:hover {
+    transform: scale(1.12);
+}
+
+.recipe-heart-btn.active {
+    color: #d65a31;
+}
+
+.recipe-heart-btn:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
